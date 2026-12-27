@@ -9,7 +9,7 @@
 **面向 DeepSeek Harness 的离线个人/家庭跨平台账单审计插件：自动嗅探微信、支付宝与银行导出账单（兼容 GB18030/BOM），冲销内部互转防重复记账，揪出隐形连续包月订阅与异常大额支出。**
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Zero native deps
+DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · Zero native deps
 <!-- /automd:compat -->
 
 > **双轴隐私边界**：轴1 执行隔离：`Plugin Local-Only`（全部账单解析、冲销与审计均在本地完成，零外联、零云同步）；轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（月度汇总、订阅清单与异常摘要会进入宿主 LLM 上下文，取决于宿主机模型端点）。
@@ -83,7 +83,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-bill-audit'
 ## 兼容性
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25`
+- **Node.js**：`>=24.9.0 <25 || >=26.13.1`
 - **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
