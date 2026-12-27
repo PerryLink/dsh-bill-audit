@@ -1,5 +1,9 @@
 # dsh-bill-audit
 
+[![npm version](https://img.shields.io/npm/v/dsh-bill-audit?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-bill-audit)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-bill-audit?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-bill-audit?ref=badge)
+
 简体中文 | [English](README-en.md)
 
 **面向 DeepSeek Harness 的离线个人/家庭跨平台账单审计插件：自动嗅探微信、支付宝与银行导出账单（兼容 GB18030/BOM），冲销内部互转防重复记账，揪出隐形连续包月订阅与异常大额支出。**
@@ -33,6 +37,11 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-bill-audit'
 > 导入我 `./bills/` 里的微信和支付宝 12 月账单，冲销掉内部互转和信用卡还款，帮我算一下真实净支出，顺便揪出所有连续包月订阅和异常大额消费。
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-bill-audit`。
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -75,7 +84,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-bill-audit'
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
-- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`cordis ^4.0.0`
+- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
 
