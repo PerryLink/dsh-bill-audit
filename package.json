@@ -1,6 +1,6 @@
 {
   "name": "dsh-bill-audit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Offline WeChat/Alipay/bank personal bill privacy audit with BigInt arithmetic, 4-trap internal transfer/refund offsetting, and forgotten subscription detection for DeepSeek Harness.",
   "type": "module",
   "main": "./lib/plugin/index.js",
