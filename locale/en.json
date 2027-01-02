@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Offline Personal & Family Bill Audit",
+    "description": "Offline WeChat/Alipay/bank bill audit with GB18030/BOM sniffing, BigInt arithmetic, internal transfer offsetting, subscription radar, and anomaly flagging.",
+    "detail": "docs/MARKET-en.md"
+  }
+}

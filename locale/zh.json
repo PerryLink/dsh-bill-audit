@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "离线个人与家庭账单隐私审计",
+    "description": "离线读取微信、支付宝与银行导出账单（兼容 GB18030/BOM），以 BigInt 精确冲销内部互转，揪出隐形连续包月订阅与异常大额支出。",
+    "detail": "docs/MARKET-zh.md"
+  }
+}
