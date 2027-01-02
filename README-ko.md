@@ -4,7 +4,7 @@
 
 **DSH 0.4.x용 다중 플랫폼 개인·가계 명세서 로컬 감사 플러그인**
 
-DSH 0.4.x · v0.1.2 · Plugin Local-Only · 설정 불필요
+DSH 0.4.x · v0.1.3 · Plugin Local-Only · 설정 불필요
 
 [简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · **한국어** · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
